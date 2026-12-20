@@ -32,7 +32,7 @@
 <div align="center">
 
   $\color{#BE1328}{\textsf{⁠♡}}$
-  [Strawpage](https://ourladyofsorrowsz.straw.page) $\color{#BE1328}{\textsf{,}}$
+  [Strawpage](https://meatcork.straw.page) $\color{#BE1328}{\textsf{,}}$
   [Atabook](https://fameandrichesrehabbitches.atabook.org/) $\color{#BE1328}{\textsf{,}}$
   [Discord](https://discordapp.com/users/1520289544333693053) $\color{#BE1328}{\textsf{,}}$
   [Tiktok](https://tiktok.com/@ungrateful_twat)
