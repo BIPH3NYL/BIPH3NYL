@@ -4,7 +4,7 @@
   <details>
   <summary> <p align="center"> $\color{#4D7DD6}{\textsf{(⁠っ⁠.⁠❛⁠ ⁠ᴗ⁠ ⁠❛⁠.⁠)⁠っ}}$ </summary>
 
- <p align="left"> Slightly inactive bcus i wasch yt short and fb reels, and maybe play roblox
+ <p align="left"> maybe
    
 </details>
 </div>
